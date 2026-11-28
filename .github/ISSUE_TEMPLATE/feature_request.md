@@ -6,6 +6,9 @@ labels: enhancement
 assignees: ''
 ---
 
+**Area (optional)**
+[UI & Views / Library & Markdown Files / Plugins & Localization / Themes]
+
 **Problem or Use Case**
 Describe the workflow bottleneck or missing capability this feature would solve.
 

@@ -18,9 +18,10 @@ A clear and concise description of what went wrong.
 A clear description of what you expected to happen.
 
 **Environment**
-- MediaVault Version: [e.g., v1.0.1]
+- MediaVault Version: [e.g., v1.0.2]
 - Operating System: [e.g., Windows 11 x64]
-- Edition: [Microsoft Store (MediaVault Atlas) / Windows Installer / Portable Edition]
+- Edition: [MediaVault Atlas (Microsoft Store) / MediaVault Edge (Windows Installer) / MediaVault Edge (Portable Edition)]
+- Language: [e.g., English, Español, Català]
 
 **Screenshots or Logs**
 If applicable, attach screenshots or console/error logs to help diagnose the issue.

@@ -1,37 +1,59 @@
 # Changelog
 
-All notable changes to **MediaVault** will be documented in this file.
+All notable changes to **MediaVault** are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+---
+
+## [1.0.2] - 2026-11-28
+
+### Added
+- **Unified Filter, Sort & Hidden Items Funnel:**
+  - Combined sorting criteria, icon-based ascending/descending toggles, multi-status checkboxes, watched and total progress range sliders, tag filters, hidden-item visibility, and one-click reset into a single top-bar filter menu that remembers your active filters per library.
+- **Richer Media Detail Sheets & Editor:**
+  - Added support for start and end dates, release/publication status, clickable external links, navigable relations to other entries in your library, and independent collapsible or expanded toggles for synopsis and personal notes.
+- **Safe Gallery Cover Deletion:**
+  - Added the ability to delete images directly from the vault cover gallery, automatically checking whether any active, trashed, or unlocked private entry still uses the image and warning before removing it.
+- **Inline Category Manager & Smart Section Navigation:**
+  - Added inline category renaming and deletion right from the sidebar category menu, automatic cleanup of empty category folders (including `General` when emptied), and direct navigation into sections that only have one category.
+- **Plugin Language Pack Support:**
+  - Refined custom language registration so community language packs (such as Catalan) stay selectable across restarts, fall back cleanly when a key is missing, and unload cleanly when the plugin is disabled or removed.
+
+### Changed
+- **User-Prompted Update Notifications:**
+  - Replaced automatic background updates in **MediaVault Edge** with a discreet bottom-right notification that lets you choose when to update or dismiss it.
+- **Cleaner Shelf Cards & Adaptive Top Bar:**
+  - Removed category text labels from shelf cover cards, matched the hidden badge icon size to the favorite heart icon, and made top-bar action buttons collapse cleanly to icons on narrower windows.
+- **Improved Kanban Board Controls:**
+  - Replaced mid-board column folding with sticky horizontal pinning for key columns, clean column hiding and restoring without empty gaps, and smoother drag-and-drop card movement.
 
 ---
 
 ## [1.0.1] - 2026-11-26
 
 ### Added
-- **Multi-Edit Mode & Hide Controls in TopBar:**
-  - Moved the **Multi-Edit** toggle and **Hide/Show Hidden Items** button directly to the contextual top toolbar, automatically adapting visibility based on the active view.
-  - Expanded bulk actions in `BatchActionBar` with batch category updates, favorite toggles, hide/unhide toggles, and action confirmation summaries showing the number of affected entries.
+- **Multi-Edit Mode & Hide Controls in Top Bar:**
+  - Moved **Multi-Edit** and **Show/Hide Hidden Items** controls into the top toolbar, adapting automatically to the active view.
+  - Expanded bulk actions with batch category assignment, favorite toggles, hide/unhide toggles, and confirmation summaries showing how many entries were updated.
 - **Hidden Entries Support:**
-  - Added the ability to hide or unhide individual entries from the card context menu or batch bar, along with a visual badge and filter indicator when hidden items are displayed.
+  - Added the ability to hide or unhide individual entries from the card context menu or bulk action bar, with a badge and indicator when hidden entries are visible.
 - **Collapsible Kanban Columns & Horizontal Scrolling:**
-  - Added collapsible column toggles when a board has more than 5 status columns, persisting collapsed states per vault in `.vault-config.json` and enabling smooth horizontal scrolling for expanded lanes.
-- **Custom Theme Updating:**
-  - Added an inline edit/cancel flow (`Pencil` / `X`) in **Appearance** settings to update both the name and the full 17-token palette and visual effects of existing custom themes.
+  - Added column collapse toggles when a board has more than 5 status columns, saving collapsed states per library and enabling horizontal scrolling.
+- **Edit Saved Custom Themes:**
+  - Added inline editing in **Settings → Appearance** to update both the name and colors/effects of existing custom themes, with a quick cancel button.
 
 ### Changed
-- **Per-Vault Sort Persistence & Two-Column Direction Menu:**
-  - Saved and restored both the active sort criterion and direction independently per vault.
-  - Redesigned the `TopBar` sort dropdown with a shared two-column direction row (**Start to end** / **End to start**).
-- **Kanban Sort Preservation & Search Filter Coherence:**
-  - Prevented dragging cards in Kanban from automatically overriding the active sort mode into `Custom order` unless `Custom order` is explicitly selected.
-  - Automatically cleared residual search queries when switching sections or views from the sidebar dock.
+- **Per-Library Sort Persistence & Two-Column Direction Selector:**
+  - Saved and restored sort criteria and direction independently per library, with a cleaner two-column direction selector.
+- **Kanban Sort Preservation & Search Reset:**
+  - Kept the active sort order intact when dragging cards on the board unless custom order is selected, and cleared residual search queries when switching sections from the sidebar.
 - **Localization Updates:**
-  - Added 30 new translation keys across all 6 supported languages (`en`, `es`, `fr`, `pt`, `de`, `ja`) covering sorting controls, multi-edit, hidden entries, collapsible Kanban lanes, and custom theme updates.
+  - Added 30 new translation keys across all 6 built-in languages (`en`, `es`, `fr`, `pt`, `de`, `ja`).
 
 ### Removed
 - **Percentage Progress Sort Option:**
-  - Removed the redundant `Progress (%)` sorting option in favor of unit-based progress sorting.
+  - Removed the redundant percentage progress sort option in favor of unit-based progress sorting.
 
 ---
 
@@ -39,28 +61,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 - **Initial Public Release (Microsoft Store & Windows x64):**
-  - Available via the **Microsoft Store** (`MediaVault Atlas`) with automatic Windows Update integration, as well as a standalone **Windows Installer** (with silent background updates) and a **Portable Edition** (`MediaVault Edge`) on GitHub Releases.
+  - Published **MediaVault Atlas** on the Microsoft Store with Windows Update integration, alongside **MediaVault Edge** (Windows Installer and Portable Edition) on GitHub Releases.
 - **Local-First Markdown Library:**
-  - Organizes your entire collection as clean, human-readable Markdown files inside your own folders—no accounts, no subscriptions, and no cloud lock-in.
-  - Instant startup via incremental metadata caching, live two-way sync when editing files in external editors, and automatic file relocation whenever you rename titles, sections, or categories.
-  - Built-in duplicate protection that warns you before overwriting an existing vault, section, or entry with the same name.
+  - Stores every entry as a clean, human-readable Markdown file inside local folders with instant incremental caching, live two-way sync, automatic file relocation on rename, duplicate name protection, and one-click `.zip` backups.
 - **Shelves, Dashboard & Kanban Board:**
-  - **Realistic Library Shelves:** Browse your collection on physical-style shelves with sorting controls, customizable column density (5 to 10 columns), half-star ratings, quick `+1` / `-1` progress buttons, and automatic gradient covers when no artwork is set.
-  - **Executive Dashboard:** Quick-resume spotlight card, live collection counters, and horizontal carousels for in-progress and recently added titles.
-  - **Interactive Kanban Board:** Drag and drop entries across customizable status columns with automatic completion dates.
-  - **Detailed Media Sheets:** Track episodes, pages, hours, or simple completion toggles, organize multi-season breakdowns and custom fields with drag-and-drop reordering, and switch statuses right from the header.
-- **Browser-Style History & Spotlight Search:**
-  - Navigate backward and forward between visited views and entries using the top bar buttons, keyboard shortcuts (`Alt + Left/Right`), or mouse side buttons, with automatic prompts to protect unsaved edits.
-  - Press `Ctrl + K` anytime for instant Spotlight search, or `Shift + Click` to select multiple entries for bulk actions.
-- **Modernized Recycle Bin:**
-  - Visual trash view displaying cover previews, search and section filters, restoration destination indicators, and one-click batch restore or permanent deletion.
+  - Customizable 5-to-10-column shelves with half-star ratings, quick `+1` / `-1` progress buttons, automatic gradient covers, an executive dashboard with quick-resume, an interactive Kanban board, and detailed media sheets with multi-season breakdowns and custom fields.
+- **Browser-Style History, Spotlight Search & Recycle Bin:**
+  - Back/forward navigation (`Alt + Left/Right` or mouse side buttons) with unsaved-changes prompts, `Ctrl + K` Spotlight search, `Shift + Click` multi-selection, and a visual recycle bin with batch restore.
 - **Zero-Knowledge Encrypted Private Vault:**
-  - PIN-protected private space secured with **AES-256-GCM** encryption.
-  - Generates a one-time offline **Recovery Key** (`VAULT-XXXX-XXXX-XXXX-XXXX`) during setup (with one-click copy and optional `.txt` export) so you can reset a forgotten PIN without losing your private entries.
-  - Includes a live session countdown timer, automatic locking after 10 minutes of inactivity, and an instant `Ctrl + L` panic lock.
-- **Visual Customization, Backups & Plugins:**
-  - **12 Built-In Themes & Custom Palette Editor:** Choose between 6 Light and 6 Dark presets or customize every interface color live.
-  - **Searchable Icon Picker:** Pick from over 150 categorized icons (or any Lucide icon name) using instant keyword search when creating or editing sections.
-  - **One-Click `.zip` Backups:** Export a complete, portable backup of your entire library at any time.
-  - **Extensible Plugin System:** Install community or official add-ons offline via `.zip` drag-and-drop or browse the on-demand Official Plugin Catalog.
-  - **6 Languages:** Full interface support in English, Spanish, French, Portuguese, German, and Japanese.
+  - PIN-protected private space secured with **AES-256-GCM** encryption, an offline recovery key (`VAULT-XXXX-XXXX-XXXX-XXXX`), a 10-minute inactivity auto-lock, and an instant `Ctrl + L` panic lock.
+- **Themes, Icons, Plugins & 6 Languages:**
+  - 12 built-in themes plus a live custom theme studio, 150+ searchable section icons, an offline `.zip` plugin system with an on-demand Official Plugin Catalog, and support for English, Spanish, Japanese, French, German, and Portuguese.
