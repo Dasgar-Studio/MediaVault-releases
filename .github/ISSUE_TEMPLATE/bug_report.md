@@ -18,7 +18,7 @@ A clear and concise description of what went wrong.
 A clear description of what you expected to happen.
 
 **Environment**
-- MediaVault Version: [e.g., v1.0.2]
+- MediaVault Version: [e.g., v1.0.3]
 - Operating System: [e.g., Windows 11 x64]
 - Edition: [MediaVault Atlas (Microsoft Store) / MediaVault Edge (Windows Installer) / MediaVault Edge (Portable Edition)]
 - Language: [e.g., English, Español, Català]
