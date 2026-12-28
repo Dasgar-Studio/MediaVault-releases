@@ -1,6 +1,6 @@
 # MediaVault
 
-**MediaVault** is a private, local-first media tracking and cataloging desktop app built by **Dasgar Studio**. Keep your series, movies, books, games, and articles in plain local files, lock sensitive items in a PIN-protected vault, customize your workspace look, and back up your library in one clickwith no accounts, subscriptions, or cloud dependencies.
+**MediaVault** is a private, local-first media tracking and cataloging desktop app built by **Dasgar Studio**. Keep your series, movies, books, games, and articles in plain local files, lock sensitive items in a PIN-protected vault, customize your workspace look, and back up your library in one click with no accounts, subscriptions, or cloud dependencies.
 
 <p align="center">
   <img src="assets/screenshots/screenshot_1.png" alt="MediaVault Dashboard Overview" width="100%" />
@@ -35,7 +35,7 @@ Choose the edition that fits your setup on **Windows 10 / Windows 11 (64-bit)**:
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/screenshots/screenshot_4.png" alt="Detailed Media Sheet" width="100%" />
+      <img src="assets/screenshots/screenshot_4.png" alt="Detailed Media Sheets" width="100%" />
       <br />
       <sub><strong>Detailed Media Sheets</strong> - Start/end dates, release status, links, relations, and season breakdowns</sub>
     </td>
@@ -74,7 +74,8 @@ Choose the edition that fits your setup on **Windows 10 / Windows 11 (64-bit)**:
 - **Dashboard:** Jump right back into what you are watching, reading, or playing with a quick-resume banner, stats, and recent/active carousels.
 - **Kanban Board:** Drag items across status columns, pin key columns to the sides, hide columns you do not need, and configure what happens when you hit 100% progress.
 - **Batch Editing:** Select multiple entries to update statuses, move across sections and categories, add tags with suggestions, toggle favorites or hidden items, or send items to Trash.
-- **Detailed Media Sheets:** Track episodes, pages, hours, or completion, plus `YYYY-MM-DD` start/end dates, release status, external links, related entries, multi-season breakdowns, custom fields, and collapsible or expanded notes and synopsis.
+- **Detailed Media Sheets:** Track episodes, pages, hours and minutes for movies, or completion, plus `YYYY-MM-DD` start/end dates, release status, external links, related entries, multi-season breakdowns, custom fields, and collapsible or expanded notes and synopsis.
+- **Clipboard Covers:** Copy and paste cover images directly from the clipboard with `Ctrl + C` and `Ctrl + V`.
 - **History, Trash & Safe Links:** Move back and forward (`Alt + ←` / `Alt + →` or mouse side buttons) with unsaved-changes prompts, confirm before opening external links, and restore deleted items from a visual Trash view.
 
 ### Encrypted Private Vault
@@ -97,6 +98,7 @@ Choose the edition that fits your setup on **Windows 10 / Windows 11 (64-bit)**:
 ### Keyboard Shortcuts
 - `Ctrl + K`: Open Spotlight Search (`↑`, `↓`, `Enter`, `Esc`).
 - `Ctrl + N`: Create a new entry.
+- `Ctrl + C` / `Ctrl + V`: Copy and paste cover images from the clipboard.
 - `Ctrl + L`: Lock or unlock the Private Vault.
 - `Alt + ←` / `Alt + →` (or Mouse Side Buttons): Go Backward / Forward.
 - `Escape`: Clear search or close open dialogs.

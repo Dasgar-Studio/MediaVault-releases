@@ -6,6 +6,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [1.0.4] - 2026-12-28
+
+### Added
+- **Clipboard Cover Copy & Paste:** Copy and paste cover images directly from the clipboard with `Ctrl + C` and `Ctrl + V`.
+- **Movie Progress in Hours & Minutes:** Switched movie progress tracking from completed/uncompleted to hours and minutes.
+
+### Changed
+- **Sharper Images & Windows Icons:** Improved image resolution and regenerated `.ico` bundles with multi-size layers (`16` to `256` px) to prevent Windows scaling artifacts.
+- **Confirmed Update Downloads:** Disabled automatic downloads in the updater, added explicit confirmation before downloading, and normalized `v` version prefixes across update notices and the release timeline.
+
+### Fixed
+- Fixed version interpolation in update prompts and modals (preventing literal `v{{version}}` strings) and resolved layer stacking (`z-index`) issues in `NewItemModal`.
+
+---
+
 ## [1.0.3] - 2026-12-17
 
 ### Added
